@@ -9,7 +9,7 @@ const impressions = [
     category: "CLASSROOM 01 / BUILDING",
     title: "Creative Building",
     titleJa: "自由な建築活動",
-    image: "images/classroom-01.jpg",
+    image: "images/01.png",
     alt: "Students building in Minecraft Education",
     description: "Students explore their creativity through Minecraft building.",
     descriptionJa: "マインクラフトを使って自由な発想で建築に取り組みます。",
