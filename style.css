@@ -100,7 +100,7 @@ button {
 ========================= */
 
 .app {
-  width: min(100% - 40px, 600px);
+  width: 75vh;
   min-height: 75vh;
   margin: auto;
   padding: 90px 0;
