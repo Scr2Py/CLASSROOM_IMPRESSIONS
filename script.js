@@ -20,7 +20,7 @@ const impressions = [
     category: "CLASSROOM 02 / PROGRAMMING",
     title: "Learning Python",
     titleJa: "Pythonプログラミング",
-    image: "images/classroom-02.jpg",
+    image: "images/02.jpg",
     alt: "Minecraft programming lesson",
     description: "Students learn programming through practical challenges.",
     descriptionJa: "実践的な課題を通してプログラミングを学びます。",
