@@ -26,16 +26,6 @@ const impressions = [
     skills: ["Creativity", "Building", "English"]
   },
   {
-    category: "CLASSROOM 03 / TEAMWORK",
-    title: "Learning Together",
-    titleJa: "みんなで学ぼう",
-    image: "images/a2.jpg",
-    alt: "Students learning together",
-    description: "Students share ideas and learn together.",
-    descriptionJa: "アイデアを共有しながら、仲間と一緒に学びます。",
-    skills: ["Communication", "Teamwork"]
-  },
-  {
     category: "CLASSROOM 04 / CREATIVITY",
     title: "Creative Challenges",
     titleJa: "創造力を育てるチャレンジ",
