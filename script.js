@@ -19,7 +19,7 @@ const impressions = [
     category: "CLASSROOM 01 / BUILDING",
     title: "Creative Building",
     titleJa: "自由な建築活動",
-    image: "images/a01.jpg",
+    image: "images/a1.jpg",
     alt: "Students building in Minecraft Education",
     description: "Students explore their creativity through Minecraft building.",
     descriptionJa: "マインクラフトを使って自由な発想で建築に取り組みます。",
@@ -29,7 +29,7 @@ const impressions = [
     category: "CLASSROOM 02 / PROGRAMMING",
     title: "Learning Python",
     titleJa: "Pythonプログラミング",
-    image: "images/a1.jpg",
+    image: "images/a2.jpg",
     alt: "Minecraft programming lesson",
     description: "Students learn programming through practical challenges.",
     descriptionJa: "実践的な課題を通してプログラミングを学びます。",
@@ -136,16 +136,6 @@ const impressions = [
     skills: ["Coding", "Python", "Logic"]
   },
   {
-    category: "CLASSROOM 13 / COLLABORATION",
-    title: "Create Together",
-    titleJa: "みんなで一緒に作ろう",
-    image: "images/a12.jpg",
-    alt: "Collaborative Minecraft project",
-    description: "Students work together and create something wonderful.",
-    descriptionJa: "仲間と協力しながら、すばらしい作品を作ります。",
-    skills: ["Teamwork", "Communication", "Creativity"]
-  },
-  {
     category: "CLASSROOM 14 / PROJECT",
     title: "Project-Based Learning",
     titleJa: "プロジェクト学習",
@@ -154,6 +144,16 @@ const impressions = [
     description: "Students plan, create, and present their own projects.",
     descriptionJa: "自分たちで計画し、作品を作り、発表します。",
     skills: ["Planning", "Presentation", "Creativity"]
+  },
+     {
+    category: "CLASSROOM 14 / FUN",
+    title: "Learning Is Fun!",
+    titleJa: "学ぶって楽しい！",
+    image: "images/a19.jpg",
+    alt: "Fun Minecraft learning experience",
+    description: "Students enjoy learning, creating, and growing together.",
+    descriptionJa: "楽しみながら学び、作り、みんなで成長していきます。",
+    skills: ["Fun", "Learning", "Teamwork"]
   },
   {
     category: "CLASSROOM 15 / CHALLENGE",
@@ -194,17 +194,8 @@ const impressions = [
     description: "Students develop skills for a creative digital future.",
     descriptionJa: "これからのデジタル社会で活躍する力を育てます。",
     skills: ["Digital Skills", "Creativity", "Technology"]
-  },
-  {
-    category: "CLASSROOM 19 / FUN",
-    title: "Learning Is Fun!",
-    titleJa: "学ぶって楽しい！",
-    image: "images/a19.jpg",
-    alt: "Fun Minecraft learning experience",
-    description: "Students enjoy learning, creating, and growing together.",
-    descriptionJa: "楽しみながら学び、作り、みんなで成長していきます。",
-    skills: ["Fun", "Learning", "Teamwork"]
   }
+
 ];
 
 
