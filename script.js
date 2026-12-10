@@ -26,16 +26,6 @@ const impressions = [
     skills: ["Creativity", "Building", "English"]
   },
   {
-    category: "CLASSROOM 02 / PROGRAMMING",
-    title: "Learning Python",
-    titleJa: "Pythonプログラミング",
-    image: "images/a2.jpg",
-    alt: "Minecraft programming lesson",
-    description: "Students learn programming through practical challenges.",
-    descriptionJa: "実践的な課題を通してプログラミングを学びます。",
-    skills: ["Python", "Logic", "Problem Solving"]
-  },
-  {
     category: "CLASSROOM 03 / TEAMWORK",
     title: "Learning Together",
     titleJa: "みんなで学ぼう",
