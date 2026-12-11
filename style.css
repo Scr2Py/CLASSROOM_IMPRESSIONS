@@ -99,13 +99,19 @@ button {
    MAIN
 ========================= */
 
-.app {
+/* .app {
   width: min(90vw, 75vh);
   aspect-ratio: 1 / 1;
   margin: 40px auto;
   padding: 30px;
-}
+} */
 
+.app {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+}
 
 /* =========================
    INTRO
